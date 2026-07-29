@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const GITHUB_TOKEN = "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";
+const GITHUB_TOKEN = process.env.NEXT_PUBLIC_GITHUB_TOKEN;
 
 function GitHubProfileCard({ username }) {
   const [data, setData] = useState();
